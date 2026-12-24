@@ -105,10 +105,10 @@ Currently focused on Full Stack Development, Backend Engineering, and DSA.
       </p>
     </td>
     <td width="50%">
-      <h3 align="center"><strong>Contributions</strong></h3>
+      <h3 align="center"><strong>Commits by Hour</strong></h3>
       <p align="center">
-        <a href="https://github-contributor-stats.vercel.app/api?username=ankushdixit0001&limit=5&theme=radical">
-          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=ankushdixit0001&limit=5&theme=radical" alt="Contributions" />
+        <a href="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ankushdixit0001&theme=radical&utcOffset=5.5">
+          <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ankushdixit0001&theme=radical&utcOffset=5.5" alt="Commits by Hour" />
         </a>
       </p>
     </td>
@@ -120,7 +120,7 @@ Currently focused on Full Stack Development, Backend Engineering, and DSA.
 <!--Contribution Graph-->
 <h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankushdixit0001&bg_color=220a28&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=false" border-radius="15">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ankushdixit0001&theme=radical" alt="Contribution Graph">
 </p>
 
 ---
