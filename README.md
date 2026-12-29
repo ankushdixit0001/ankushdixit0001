@@ -751,11 +751,13 @@ Currently focused on Full Stack Development, Backend Engineering, and DSA.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=George%20Washington&quote=Be%20courteous%20to%20all%2C%20but%20intimate%20with%20few%2C%20and%20let%20those%20few%20be%20well%20tried%20before%20you%20give%20them%20your%20confidence.%20&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Alfred%20Adler&quote=It%20is%20very%20obvious%20that%20we%20are%20not%20influenced%20by%20'facts'%20but%20by%20our%20interpretation%20of%20the%20facts.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
